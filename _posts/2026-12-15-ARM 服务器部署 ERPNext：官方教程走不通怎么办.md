@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2026-12-15 17:14:04 +0800
+date: 2026-12-15 14:41:53 +0800
 title: "ARM 服务器部署 ERPNext：官方教程走不通怎么办"
-slug: "1797326044"
+slug: "1797316913"
 categories: 软件应用
 tags: [Web, 软件应用, Linux, ERP, ERPNext, Docker, ARM, Frappe, 自托管]
 ---
